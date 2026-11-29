@@ -1,16 +1,13 @@
-class Solution {
-public:
-    /**
-     * 代码中的类名、方法名、参数名已经指定，请勿修改，直接返回方法规定的值即可
-     *
-     * 计算 n 的阶乘
-     * @param n int整型 
-     * @return int整型
-     */
-    int factorialOfN(int n) {
-        int sum = 1;
-        for (int i = 1; i <= n; i++)
-            sum *= i;
-        return sum;
-    }
-};
+#include <bits/stdc++.h>
+using namespace std;
+#define int long long
+
+signed main()
+{
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr); cout.tie(nullptr);
+    
+    // 你的代码
+    
+    return 0;
+}

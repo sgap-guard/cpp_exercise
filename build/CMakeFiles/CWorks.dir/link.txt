@@ -1,0 +1,3 @@
+D:\VisualStudio\Products\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe -E rm -f CMakeFiles\CWorks.dir/objects.a
+D:\mingw64\bin\ar.exe qc CMakeFiles\CWorks.dir/objects.a @CMakeFiles\CWorks.dir\objects1.rsp
+D:\mingw64\bin\g++.exe  /utf-8 -Wl,--whole-archive CMakeFiles\CWorks.dir/objects.a -Wl,--no-whole-archive -o CWorks.exe -Wl,--out-implib,libCWorks.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\CWorks.dir\linkLibs.rsp
