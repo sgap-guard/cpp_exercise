@@ -3,27 +3,29 @@ using namespace std;
 
 signed main()
 {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
     int t; cin >> t;
-    for (int i= 1; i <= t; i++)
+    while (t--)
     {
-        int cnt1 = 0, cnt2 = 0;
-        bool dg = false;
-        bool flag = false;
         string s; cin >> s;
-        for (char c : s)
+        int b = 0, g = 0;
+        bool ok = true;
+        for (int i = 0; i < (int)s.size(); i++)
         {
-            if (c == 'B') cnt1++;
-            else if (c == 'G') cnt2++;
-            if (cnt1 == 3 || cnt2 == 3)
+            if (s[i] == 'B') b++;
+            else g++;
+            // 中途任一方已达3胜则非法（比赛应已结束）
+            if (i != (int)s.size() - 1 && (b == 3 || g == 3))
             {
-                flag = true;
+                ok = false;
                 break;
             }
-            if (cnt1 > cnt2) dg = true;
-            else if (cnt1 < cnt2) dg = false;
         }
-            if (flag && cnt1 == 3) cout << "Yes" << endl;
-            else cout << "No" << endl;
+        if (ok && b == 3 && g <= 2 && s.back() == 'B')
+            cout << "YES\n";
+        else
+            cout << "NO\n";
     }
     return 0;
 }

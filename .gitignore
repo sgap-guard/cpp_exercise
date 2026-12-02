@@ -42,6 +42,7 @@ Thumbs.db
 
 # CMake相关
 build/*.*
+build-cxx26/*.*
 cmake-build-debug/*.*
 
 # IDEA相关
