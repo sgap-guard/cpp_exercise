@@ -2,6 +2,7 @@
 using namespace std;
 
 void getInfo(int a[], int n, int &mx, int &mn, int &cnt)
+// &代表引用，即函数内部对mx, mn, cnt的修改会反映到函数外部
 {
     mx = mn = a[0];
     double sum = 0;
