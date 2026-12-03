@@ -49,4 +49,4 @@ cmake-build-debug/*.*
 .idea/*.*
 
 # 个人学习
-CPP-Study-Souce/*.*
+CPP-Study-Souce/*.*build/
