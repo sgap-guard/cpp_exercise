@@ -15,6 +15,7 @@ bool sxh(int n)
 
 signed main()
 {
+    cout << "刘佳林 2604090112" << endl;
     int n; cin >> n;
     for (int i = 1; i <= n; i++)
     {
