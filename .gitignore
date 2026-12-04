@@ -40,6 +40,9 @@ Thumbs.db
 #CPH相关
 .cph/*.*
 
+# VS Code 单文件编译产物（每个 .cpp 对应一个可执行文件）
+.build/
+
 # CMake相关
 build/*.*
 build-cxx26/*.*
