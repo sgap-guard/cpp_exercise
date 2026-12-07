@@ -1,16 +1,13 @@
 #include <bits/stdc++.h>
 using namespace std;
-
-int fun(int n)
-{
-    if (n == 1) return 1;
-    return n + fun(n - 1);
-}
+#define int long long
 
 signed main()
 {
-    int n;
-    cin >> n;
-    cout << fun(n) << endl;
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr); cout.tie(nullptr);
+    
+    // 你的代码
+    
     return 0;
 }
