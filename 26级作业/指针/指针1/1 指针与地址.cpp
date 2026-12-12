@@ -10,9 +10,7 @@ signed main()
     cin >> a >> b;
     int *p = &a, *q = &b;
     cout << "a=" << a << ",b=" << b << endl;
-    int temp = *p;
-    *p = *q;
-    *q = temp;
+    swap(*p, *q);
     cout << "a=" << a << ",b=" << b << endl;
     return 0;
 }

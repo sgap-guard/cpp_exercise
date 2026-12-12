@@ -1,5 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
+#define int long long
 
 void stu_sco(double *arr, int n, double *avg, double *max, double *min)
 {
@@ -15,12 +16,12 @@ void stu_sco(double *arr, int n, double *avg, double *max, double *min)
     *avg = sum / n;
 }
 
-int main()
+signed main()
 {
     ios::sync_with_stdio(false);
     cin.tie(nullptr); cout.tie(nullptr);
     int n; cin >> n;
-    double *a = new double[n]; // 动态内存分配
+    auto *a = new double[n]; // 动态内存分配
     // new：在堆上申请内存并返回指针
     // delete：释放堆上申请的内存
     for (int i = 0; i < n; i++) cin >> a[i];
