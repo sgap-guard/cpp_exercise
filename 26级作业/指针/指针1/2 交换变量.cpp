@@ -9,7 +9,7 @@ signed main()
     int a, b;
     cin >> a >> b;
     int *p = &a, *q = &b;
-    swap(p, q);
+    swap(*p, *q);
     cout << a << " " << b << endl;
     return 0;
 }
