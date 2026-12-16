@@ -23,6 +23,7 @@ signed main()
     for (int i = 1; i <= n; i++)
     {
         if (s[i].name.find(name) != string::npos)
+        // 判断一个字符串是否包含另一个字符串，npos表示未找到，返回值为string::npos
         {
             cout << s[i].id << " " << s[i].name << " " << s[i].score[0] << " " << s[i].score[1] << " " << s[i].score[2] << endl;
             found = true;
