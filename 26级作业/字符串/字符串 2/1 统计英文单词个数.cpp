@@ -25,11 +25,12 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-int main()
+signed main()
 {
     string s;
     getline(cin, s);
     stringstream ss(s);
+    // 使用stringstream切分字符串，每个单词之间用空格隔开，然后统计单词个数。
     string word;
     int cnt = 0;
     while (ss >> word)
