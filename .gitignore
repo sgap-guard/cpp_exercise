@@ -53,3 +53,6 @@ cmake-build-debug/*.*
 
 # 个人学习
 CPP-Study-Souce/*.*build/
+
+# CMake 单题构建产物（一题一 exe，自动生成）
+bin/
