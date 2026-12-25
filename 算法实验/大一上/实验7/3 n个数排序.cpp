@@ -3,7 +3,7 @@ using namespace std;
 #define int long long
 
 static void bubbleSort(int *p, int c)
-// å†’æ³¡æ’åºæŒ‡é’ˆç‰ˆ
+// Ã°ÅİÅÅĞòÖ¸Õë°æ
 {
     for (int i = 0; i < c - 1; i++)
     {
@@ -21,6 +21,7 @@ static void bubbleSort(int *p, int c)
 
 signed main()
 {
+    cout << "2604090112 Áõ¼ÑÁÖ" << endl;
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
     int k; cin >> k;
@@ -28,7 +29,7 @@ signed main()
     {
         int n; cin >> n;
         int arr[105];
-        int *p = arr; // æŒ‡å‘çš„æ˜¯æ•°ç»„çš„é¦–åœ°å€
+        int *p = arr; // Ö¸ÏòµÄÊÇÊı×éµÄÊ×µØÖ·
         for (int i = 0; i < n; i++) cin >> *(p + i);
         bubbleSort(p, n);
         for (int i = 0; i < n; i++)
@@ -42,7 +43,7 @@ signed main()
 }
 
 
-// ä½¿ç”¨ STL ä¸­çš„ sort å‡½æ•°è¿›è¡Œæ’åº
+// Ê¹ÓÃ STL ÖĞµÄ sort º¯Êı½øĞĞÅÅĞò
 // #include <bits/stdc++.h>
 // using namespace std;
 // #define int long long

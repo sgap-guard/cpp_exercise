@@ -1,4 +1,4 @@
-// æŒ‡é’ˆåšæ³•
+// Ö¸Õë×ö·¨
 #include <bits/stdc++.h>
 using namespace std;
 #define int long long
@@ -14,6 +14,7 @@ static void reverseRange(char* l, char* r)
 
 signed main()
 {
+    cout << "2604090112 Áõ¼ÑÁÖ" << endl;
     ios_base::sync_with_stdio(false);
     cin.tie(nullptr);
     string s;
@@ -23,19 +24,19 @@ signed main()
         cout << s << endl;
         return 0;
     }
-    char* base = &s[0]; // é¦–å…ƒç´ åœ°å€
+    char* base = &s[0]; // Ê×ÔªËØµØÖ·
     char* end = base + s.size() - 1;
-    char* p = base; // æ‰«ææŒ‡é’ˆ
-    char* head = base; // å½“å‰å•è¯èµ·ç‚¹
+    char* p = base; // É¨ÃèÖ¸Õë
+    char* head = base; // µ±Ç°µ¥´ÊÆğµã
     while (p <= end + 1)
     {
         if (p > end || *p == ' ')
         {
-            if (p > head) // éç©ºå•è¯æ‰åè½¬
+            if (p > head) // ·Ç¿Õµ¥´Ê²Å·´×ª
             {
                 reverseRange(head, p - 1);
             }
-            head = p + 1; // è·³è¿‡è¿™ä¸ªç©ºæ ¼
+            head = p + 1; // Ìø¹ıÕâ¸ö¿Õ¸ñ
         }
         ++p;
     }
@@ -43,7 +44,7 @@ signed main()
     return 0;
 }
 
-// æ™®é€šåšæ³•
+// ÆÕÍ¨×ö·¨
 // #include <bits/stdc++.h>
 // using namespace std;
 // #define int long long

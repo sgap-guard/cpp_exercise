@@ -5,6 +5,7 @@ static string keywords[] = {"if", "else", "while", "for", "int",
     "float", "return", "break", "continue"};
 signed main()
 {
+    cout << "2604090112 Áõ¼ÑÁÖ" << endl;
     ios_base::sync_with_stdio(false);
     cin.tie(nullptr); cout.tie(nullptr);
     int n; cin >> n;

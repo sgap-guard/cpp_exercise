@@ -42,6 +42,7 @@ Thumbs.db
 
 # VS Code 单文件编译产物（每个 .cpp 对应一个可执行文件）
 .build/
+bin/*.*
 
 # CMake相关
 build/*.*

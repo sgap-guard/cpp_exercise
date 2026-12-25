@@ -4,6 +4,7 @@ using namespace std;
 
 signed main()
 {
+    cout << "2604090112 Áõ¼ÑÁÖ" << endl;
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
     int n; cin >> n;
